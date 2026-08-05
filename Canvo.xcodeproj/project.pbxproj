@@ -130,6 +130,7 @@
 				en,
 				Base,
 				ru,
+				es,
 			);
 			mainGroup = D1ACB3192ECB560000411AD6;
 			minimizedProjectReferenceProxies = 1;

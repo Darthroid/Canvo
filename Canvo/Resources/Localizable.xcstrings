@@ -13,6 +13,12 @@
             "state" : "translated",
             "value" : "%lld"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
         }
       }
     },
@@ -24,6 +30,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld элементов"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld nodos"
           }
         }
       }
@@ -43,6 +55,12 @@
             "state" : "translated",
             "value" : "%1$lld из %2$lld"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld de %2$lld"
+          }
         }
       }
     },
@@ -54,6 +72,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "0 элементов"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0 nodos"
           }
         }
       }
@@ -72,6 +96,12 @@
             "state" : "translated",
             "value" : "Поддержка"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca y soporte"
+          }
         }
       }
     },
@@ -81,6 +111,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Добавить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir"
           }
         }
       }
@@ -94,6 +130,12 @@
             "state" : "translated",
             "value" : "Добавить обложку"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir portada"
+          }
         }
       }
     },
@@ -105,6 +147,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Добавить связь"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir enlace"
           }
         }
       }
@@ -118,6 +166,12 @@
             "state" : "translated",
             "value" : "Добавьте процесс адаптации, идеи монетизации, нестандартные сценарии..."
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade flujo de incorporación, ideas de monetización, casos límite..."
+          }
         }
       }
     },
@@ -129,6 +183,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Добавить смежные идеи"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir ideas relacionadas"
           }
         }
       }
@@ -142,6 +202,12 @@
             "state" : "translated",
             "value" : "Добавьте теги, разделенные запятыми"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade etiquetas separadas por comas"
+          }
         }
       }
     },
@@ -153,6 +219,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ИИ"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IA"
           }
         }
       }
@@ -166,6 +238,12 @@
             "state" : "translated",
             "value" : "ИИ Редактор"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor de IA"
+          }
         }
       }
     },
@@ -177,6 +255,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ИИ Картинка"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imagen de IA"
           }
         }
       }
@@ -190,6 +274,12 @@
             "state" : "translated",
             "value" : "ИИ превратит одну мысль в структурированную интеллект-карту за секунды"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IA convierte una idea única en un mapa mental estructurado en segundos"
+          }
         }
       }
     },
@@ -201,6 +291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ИИ сгенерирует структурированный канвас по вашему описанию"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La IA generará un lienzo estructurado basado en tu descripción"
           }
         }
       }
@@ -214,6 +310,12 @@
             "state" : "translated",
             "value" : "Все"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todo"
+          }
         }
       }
     },
@@ -225,6 +327,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Проанализировать"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analizar"
           }
         }
       }
@@ -238,6 +346,12 @@
             "state" : "translated",
             "value" : "Проанализировать канвас"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analizar lienzo"
+          }
         }
       }
     },
@@ -249,6 +363,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Анализируем"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analizando"
           }
         }
       }
@@ -262,6 +382,12 @@
             "state" : "translated",
             "value" : "Анализируем структуру"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analizando estructura"
+          }
         }
       }
     },
@@ -273,6 +399,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Язык приложения"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idioma de la aplicación"
           }
         }
       }
@@ -286,6 +418,12 @@
             "state" : "translated",
             "value" : "Внешний вид"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apariencia"
+          }
         }
       }
     },
@@ -297,6 +435,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Применять при экспорте"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplicar a las exportaciones"
           }
         }
       }
@@ -310,6 +454,12 @@
             "state" : "translated",
             "value" : "Применяем…"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplicando…"
+          }
         }
       }
     },
@@ -321,6 +471,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Вы действительно хотите удалить %@?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Estás seguro de que quieres eliminar %@?"
           }
         }
       }
@@ -334,6 +490,12 @@
             "state" : "translated",
             "value" : "Вы действительно хотите удалить этот элемент?"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Estás seguro de que quieres eliminar este elemento?"
+          }
         }
       }
     },
@@ -345,6 +507,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Чертеж"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plano"
           }
         }
       }
@@ -358,6 +526,12 @@
             "state" : "translated",
             "value" : "Разбить структуру"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desglosar estructura"
+          }
         }
       }
     },
@@ -369,6 +543,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Превращайте хаос в порядок"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poner orden al caos"
           }
         }
       }
@@ -382,6 +562,12 @@
             "state" : "translated",
             "value" : "Отмена"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
         }
       }
     },
@@ -394,6 +580,12 @@
             "state" : "translated",
             "value" : "Анализ канваса"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Análisis del lienzo"
+          }
         }
       }
     },
@@ -404,6 +596,12 @@
             "state" : "translated",
             "value" : "Экспорт канваса"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportar lienzo"
+          }
         }
       }
     },
@@ -413,6 +611,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "JSON канваса"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JSON del lienzo"
           }
         }
       }
@@ -426,6 +630,12 @@
             "state" : "translated",
             "value" : "Имя канваса"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre del lienzo"
+          }
         }
       }
     },
@@ -434,6 +644,12 @@
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canvo"
+          }
+        },
+        "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Canvo"
@@ -450,6 +666,12 @@
             "state" : "translated",
             "value" : "Дочерние элементы"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nodos hijos"
+          }
         }
       }
     },
@@ -461,6 +683,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Выбрать изображение"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elegir foto"
           }
         }
       }
@@ -474,6 +702,12 @@
             "state" : "translated",
             "value" : "Цвет"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color"
+          }
         }
       }
     },
@@ -485,6 +719,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Объединить в единую концепцию"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Combinar en un concepto único"
           }
         }
       }
@@ -498,6 +738,12 @@
             "state" : "translated",
             "value" : "Объедини в требования продукта или ключевые концепции"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Combinar en requisitos del producto o concepto central..."
+          }
         }
       }
     },
@@ -509,6 +755,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Связанные элементы"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conectado"
           }
         }
       }
@@ -522,6 +774,12 @@
             "state" : "translated",
             "value" : "Связанные элементы"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nodos conectados"
+          }
         }
       }
     },
@@ -533,6 +791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Продолжить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuar"
           }
         }
       }
@@ -546,6 +810,12 @@
             "state" : "translated",
             "value" : "Копировать в буфер обмена"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar en portapapeles"
+          }
         }
       }
     },
@@ -557,6 +827,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Создать"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear"
           }
         }
       }
@@ -570,6 +846,12 @@
             "state" : "translated",
             "value" : "Создайте канвас вручную или сгенерируйте его с помощью ИИ."
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea un lienzo manualmente o genéralo con IA."
+          }
         }
       }
     },
@@ -581,6 +863,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Создать канвас"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear lienzo"
           }
         }
       }
@@ -594,6 +882,12 @@
             "state" : "translated",
             "value" : "Создать вручную"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear manualmente"
+          }
         }
       }
     },
@@ -605,6 +899,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Создать элемент"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear nodo"
           }
         }
       }
@@ -618,6 +918,12 @@
             "state" : "translated",
             "value" : "Создание канваса"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creando lienzo"
+          }
         }
       }
     },
@@ -629,6 +935,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Создание основной идеи"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generando idea principal"
           }
         }
       }
@@ -642,6 +954,12 @@
             "state" : "translated",
             "value" : "Создаем связанные темы"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creando temas relacionados"
+          }
         }
       }
     },
@@ -653,6 +971,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Временно недоступно"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualmente no disponible"
           }
         }
       }
@@ -666,6 +990,12 @@
             "state" : "translated",
             "value" : "Редактировать"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalizar"
+          }
         }
       }
     },
@@ -675,6 +1005,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Свои инструкции"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrucción personalizada"
           }
         }
       }
@@ -688,6 +1024,12 @@
             "state" : "translated",
             "value" : "Опасная зона"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zona de peligro"
+          }
         }
       }
     },
@@ -699,6 +1041,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Темная"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oscura"
           }
         }
       }
@@ -712,6 +1060,12 @@
             "state" : "translated",
             "value" : "Удалить"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar"
+          }
         }
       }
     },
@@ -723,6 +1077,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Удалить канвас"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar lienzo"
           }
         }
       }
@@ -736,6 +1096,12 @@
             "state" : "translated",
             "value" : "Удалить элемент"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar nodo"
+          }
         }
       }
     },
@@ -748,6 +1114,12 @@
             "state" : "translated",
             "value" : "Опишите тему, ИИ построит канвас"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Describe un tema y la IA creará un lienzo"
+          }
         }
       }
     },
@@ -758,6 +1130,12 @@
             "state" : "translated",
             "value" : "Опишите как ИИ должно изменить элемент"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Describe cómo debe modificar el nodo la IA"
+          }
         }
       }
     },
@@ -767,6 +1145,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Опишите что вы хотите чтобы ИИ сделал"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Describe lo que quieres que haga la IA"
           }
         }
       }
@@ -780,6 +1164,12 @@
             "state" : "translated",
             "value" : "Описание"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detalle"
+          }
         }
       }
     },
@@ -791,6 +1181,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Снять защиту"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deshabilitar protección"
           }
         }
       }
@@ -804,6 +1200,12 @@
             "state" : "translated",
             "value" : "Готово"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hecho"
+          }
         }
       }
     },
@@ -815,6 +1217,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Дважды коснитесь выбранного элемента, чтобы просмотреть и отредактировать его содержимое."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca dos veces un nodo seleccionado para ver y editar su contenido."
           }
         }
       }
@@ -828,6 +1236,12 @@
             "state" : "translated",
             "value" : "Пример: Запуск стартапа, идеи, анализ рынка, маркетинг"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ejemplo: lanzamiento de startup, idea, mercado, marketing"
+          }
         }
       }
     },
@@ -839,6 +1253,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Редактировать"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar"
           }
         }
       }
@@ -852,6 +1272,12 @@
             "state" : "translated",
             "value" : "Редактировать канвас"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar lienzo"
+          }
         }
       }
     },
@@ -863,6 +1289,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Редактировать канвас с ИИ"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar lienzo con IA"
           }
         }
       }
@@ -876,6 +1308,12 @@
             "state" : "translated",
             "value" : "Редактировать элемент"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar nodo"
+          }
         }
       }
     },
@@ -887,6 +1325,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Весь канвас"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lienzo completo"
           }
         }
       }
@@ -900,6 +1344,12 @@
             "state" : "translated",
             "value" : "Ошибка"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error"
+          }
         }
       }
     },
@@ -911,6 +1361,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Расширить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expandir"
           }
         }
       }
@@ -924,6 +1380,12 @@
             "state" : "translated",
             "value" : "Расширяем %@"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expandiendo %@"
+          }
         }
       }
     },
@@ -935,6 +1397,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Расширяем…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expandiendo…"
           }
         }
       }
@@ -948,6 +1416,12 @@
             "state" : "translated",
             "value" : "Расширяем…"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expandiendo…"
+          }
         }
       }
     },
@@ -959,6 +1433,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Объяснить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explicar"
           }
         }
       }
@@ -972,6 +1452,12 @@
             "state" : "translated",
             "value" : "Объясни связи между системами, потоками и компонентами…"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explica las relaciones entre sistemas, flujos o componentes..."
+          }
         }
       }
     },
@@ -983,6 +1469,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Создаем объяснение…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generando explicación…"
           }
         }
       }
@@ -996,6 +1488,12 @@
             "state" : "translated",
             "value" : "Исследуйте идеи через связи, а не бесконечные заметки"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explora ideas a través de conexiones en lugar de notas infinitas"
+          }
         }
       }
     },
@@ -1005,6 +1503,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Экспортировать как"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportar como"
           }
         }
       }
@@ -1018,6 +1522,12 @@
             "state" : "translated",
             "value" : "Расширяем %@"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expandiendo %@"
+          }
         }
       }
     },
@@ -1029,6 +1539,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Добавить в избранное"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorito"
           }
         }
       }
@@ -1042,6 +1558,12 @@
             "state" : "translated",
             "value" : "Избранные"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favoritos"
+          }
         }
       }
     },
@@ -1053,6 +1575,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Завершение"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finalizando"
           }
         }
       }
@@ -1066,6 +1594,12 @@
             "state" : "translated",
             "value" : "Сфокусироваться"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enfocar"
+          }
         }
       }
     },
@@ -1077,6 +1611,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Режим фокусирования"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modo enfoque"
           }
         }
       }
@@ -1090,6 +1630,12 @@
             "state" : "translated",
             "value" : "Лес"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosque"
+          }
         }
       }
     },
@@ -1101,6 +1647,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сгенерировать"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generar"
           }
         }
       }
@@ -1114,6 +1666,12 @@
             "state" : "translated",
             "value" : "Создать элементы"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generar nodos"
+          }
         }
       }
     },
@@ -1125,6 +1683,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Создать с ИИ"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generar con IA"
           }
         }
       }
@@ -1138,6 +1702,12 @@
             "state" : "translated",
             "value" : "Создаем элементы"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generando nodos"
+          }
         }
       }
     },
@@ -1149,6 +1719,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Создаем теги…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generando etiquetas…"
           }
         }
       }
@@ -1162,6 +1738,12 @@
             "state" : "translated",
             "value" : "Генерация завершилась с ошибкой"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generación fallida"
+          }
         }
       }
     },
@@ -1173,6 +1755,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Приступить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comenzar"
           }
         }
       }
@@ -1186,6 +1774,12 @@
             "state" : "translated",
             "value" : "Сетка"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Malla"
+          }
         }
       }
     },
@@ -1196,6 +1790,12 @@
             "state" : "translated",
             "value" : "Скрыть сектку"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar malla"
+          }
         }
       }
     },
@@ -1205,6 +1805,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Скрыть содержание"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar esquema"
           }
         }
       }
@@ -1218,6 +1824,12 @@
             "state" : "translated",
             "value" : "Иерархическая структура с ветвями и подтемами."
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estructura jerárquica con ramas y subtemas."
+          }
         }
       }
     },
@@ -1230,6 +1842,12 @@
             "state" : "translated",
             "value" : "Идеи"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ideas"
+          }
         }
       }
     },
@@ -1239,6 +1857,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Иммерсивный режим"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modo inmersivo"
           }
         }
       }
@@ -1252,6 +1876,12 @@
             "state" : "translated",
             "value" : "Импортировать канвас"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importar lienzo"
+          }
         }
       }
     },
@@ -1263,6 +1893,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Импорт завершился с ошибкой"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importación fallida"
           }
         }
       }
@@ -1276,6 +1912,12 @@
             "state" : "translated",
             "value" : "Улучшить"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mejorar"
+          }
         }
       }
     },
@@ -1288,6 +1930,12 @@
             "state" : "translated",
             "value" : "Улучшаем тон…"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mejorando tono…"
+          }
         }
       }
     },
@@ -1299,6 +1947,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Улучшаем…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mejorando…"
           }
         }
       }
@@ -1315,6 +1969,12 @@
             "state" : "translated",
             "value" : "Язык"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idioma"
+          }
         }
       }
     },
@@ -1326,6 +1986,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Схема размещения"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseño"
           }
         }
       }
@@ -1339,6 +2005,12 @@
             "state" : "translated",
             "value" : "Библиотека"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biblioteca"
+          }
         }
       }
     },
@@ -1350,6 +2022,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Светлая"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claro"
           }
         }
       }
@@ -1363,6 +2041,12 @@
             "state" : "translated",
             "value" : "Список"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista"
+          }
         }
       }
     },
@@ -1374,6 +2058,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сокращаем…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acortando…"
           }
         }
       }
@@ -1391,6 +2081,12 @@
             "state" : "translated",
             "value" : "Markdown + изображения (.zip)"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown + imágenes (.zip)"
+          }
         }
       }
     },
@@ -1402,6 +2098,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Объединить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fusionar"
           }
         }
       }
@@ -1415,6 +2117,12 @@
             "state" : "translated",
             "value" : "Объединить элементы"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fusionar nodos"
+          }
         }
       }
     },
@@ -1426,6 +2134,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Объединяем элементы"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fusionando nodos"
           }
         }
       }
@@ -1439,6 +2153,12 @@
             "state" : "translated",
             "value" : "Полночь"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medianoche"
+          }
         }
       }
     },
@@ -1450,6 +2170,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Имя"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre"
           }
         }
       }
@@ -1463,6 +2189,12 @@
             "state" : "translated",
             "value" : "Далее"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siguiente"
+          }
         }
       }
     },
@@ -1474,6 +2206,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Нет канвасов"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no hay lienzos"
           }
         }
       }
@@ -1487,6 +2225,12 @@
             "state" : "translated",
             "value" : "Нет связанных элементов"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin nodos conectados"
+          }
         }
       }
     },
@@ -1498,6 +2242,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Описание отсутсвует"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin descripción"
           }
         }
       }
@@ -1511,6 +2261,12 @@
             "state" : "translated",
             "value" : "Нет избранных"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin favoritos"
+          }
         }
       }
     },
@@ -1522,6 +2278,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Нет недавних канвасов"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin lienzos recientes"
           }
         }
       }
@@ -1535,6 +2297,12 @@
             "state" : "translated",
             "value" : "Нет результатов"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin resultados"
+          }
         }
       }
     },
@@ -1546,6 +2314,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Нордическая"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nordic"
           }
         }
       }
@@ -1559,6 +2333,12 @@
             "state" : "translated",
             "value" : "Океан"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Océano"
+          }
         }
       }
     },
@@ -1570,6 +2350,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ОК"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aceptar"
           }
         }
       }
@@ -1583,6 +2369,12 @@
             "state" : "translated",
             "value" : "В центре — основная идея, связанные темы расположены вокруг"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Una idea central con temas conectados alrededor"
+          }
         }
       }
     },
@@ -1594,6 +2386,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Показать детали"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ver detalles"
           }
         }
       }
@@ -1607,6 +2405,12 @@
             "state" : "translated",
             "value" : "Содержание"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esquema"
+          }
         }
       }
     },
@@ -1618,6 +2422,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Бумага"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papel"
           }
         }
       }
@@ -1634,6 +2444,12 @@
             "state" : "translated",
             "value" : "Позиция"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posición"
+          }
         }
       }
     },
@@ -1643,6 +2459,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Печать"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imprimir"
           }
         }
       }
@@ -1656,6 +2478,12 @@
             "state" : "translated",
             "value" : "Политика конфиденциальности"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Política de privacidad"
+          }
         }
       }
     },
@@ -1667,6 +2495,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Профессионально"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profesional"
           }
         }
       }
@@ -1680,6 +2514,12 @@
             "state" : "translated",
             "value" : "Установить защиту"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proteger"
+          }
         }
       }
     },
@@ -1691,6 +2531,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Круговая диаграмма"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radial"
           }
         }
       }
@@ -1704,6 +2550,12 @@
             "state" : "translated",
             "value" : "Реальный размер"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaño real"
+          }
         }
       }
     },
@@ -1715,6 +2567,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Недавние"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recientes"
           }
         }
       }
@@ -1728,6 +2586,12 @@
             "state" : "translated",
             "value" : "Переделать"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rehacer"
+          }
         }
       }
     },
@@ -1739,6 +2603,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Удалить из избранного"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar de favoritos"
           }
         }
       }
@@ -1752,6 +2622,12 @@
             "state" : "translated",
             "value" : "Удалить изображение"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar imagen"
+          }
         }
       }
     },
@@ -1763,6 +2639,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переименовать"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renombrar"
           }
         }
       }
@@ -1776,6 +2658,12 @@
             "state" : "translated",
             "value" : "Заменить"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reemplazar"
+          }
         }
       }
     },
@@ -1787,6 +2675,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Заменить %@?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Reemplazar %@?"
           }
         }
       }
@@ -1800,6 +2694,12 @@
             "state" : "translated",
             "value" : "Сообщить о проблеме"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reportar un problema"
+          }
         }
       }
     },
@@ -1811,6 +2711,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ретровейв"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retrowave"
           }
         }
       }
@@ -1824,6 +2730,12 @@
             "state" : "translated",
             "value" : "Оценить в App Store"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reseñar en la App Store"
+          }
         }
       }
     },
@@ -1835,6 +2747,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переписать"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reescribir"
           }
         }
       }
@@ -1848,6 +2766,12 @@
             "state" : "translated",
             "value" : "Сохраняйте важные канвасы для быстрого доступа в любое время."
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda lienzos importantes para acceso rápido en cualquier momento."
+          }
         }
       }
     },
@@ -1858,6 +2782,12 @@
             "state" : "translated",
             "value" : "Контекст"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alcance"
+          }
         }
       }
     },
@@ -1867,6 +2797,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Поиск элементов"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar nodos"
           }
         }
       }
@@ -1880,6 +2816,12 @@
             "state" : "translated",
             "value" : "Защищено"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seguro"
+          }
         }
       }
     },
@@ -1891,6 +2833,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Выбрать"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar"
           }
         }
       }
@@ -1904,6 +2852,12 @@
             "state" : "translated",
             "value" : "Выберите несколько элементов, ИИ проанализирует, организует или расширит ваши идеи."
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona varios nodos y deja que la IA analice, organice o amplíe tus ideas."
+          }
         }
       }
     },
@@ -1915,6 +2869,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Выбор элемента"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar nodos"
           }
         }
       }
@@ -1928,6 +2888,12 @@
             "state" : "translated",
             "value" : "Выборка"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selección"
+          }
         }
       }
     },
@@ -1939,6 +2905,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Выборка"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selección"
           }
         }
       }
@@ -1952,6 +2924,12 @@
             "state" : "translated",
             "value" : "Настройки"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración"
+          }
         }
       }
     },
@@ -1963,6 +2941,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Укороитть"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acortar"
           }
         }
       }
@@ -1976,6 +2960,12 @@
             "state" : "translated",
             "value" : "Показать все"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar todo"
+          }
         }
       }
     },
@@ -1985,6 +2975,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Показать сетку"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar malla"
           }
         }
       }
@@ -1998,6 +2994,12 @@
             "state" : "translated",
             "value" : "Показать приветствие"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar incorporación"
+          }
         }
       }
     },
@@ -2007,6 +3009,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Показать содержание"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar esquema"
           }
         }
       }
@@ -2020,6 +3028,12 @@
             "state" : "translated",
             "value" : "Показать/скрыть сетку"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar/Ocultar malla"
+          }
         }
       }
     },
@@ -2032,6 +3046,12 @@
             "state" : "translated",
             "value" : "Показать/скрыть содержание"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar/Ocultar esquema"
+          }
         }
       }
     },
@@ -2041,6 +3061,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Упростить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simplificar"
           }
         }
       }
@@ -2054,6 +3080,12 @@
             "state" : "translated",
             "value" : "Упрощаем…"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simplificando…"
+          }
         }
       }
     },
@@ -2065,6 +3097,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Пропустить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saltar"
           }
         }
       }
@@ -2078,6 +3116,12 @@
             "state" : "translated",
             "value" : "Что-то пошло не так"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Algo salió mal"
+          }
         }
       }
     },
@@ -2089,6 +3133,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Начните с чистого канваса"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comenzar con un lienzo en blanco"
           }
         }
       }
@@ -2102,6 +3152,12 @@
             "state" : "translated",
             "value" : "Начните с идеи"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empezar con una idea"
+          }
         }
       }
     },
@@ -2113,6 +3169,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Суммаризируем"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resumiendo"
           }
         }
       }
@@ -2126,6 +3188,12 @@
             "state" : "translated",
             "value" : "Фильтр тегов"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filtro de etiquetas"
+          }
         }
       }
     },
@@ -2137,6 +3205,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Теги"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etiquetas"
           }
         }
       }
@@ -2150,6 +3224,12 @@
             "state" : "translated",
             "value" : "Снять фото"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tomar foto"
+          }
         }
       }
     },
@@ -2161,6 +3241,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Коснитесь элемента, чтобы выбрать его для редактирования, перемещения или выполнения действий с использованием ИИ."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca un nodo para seleccionarlo, moverlo o realizar acciones de IA."
           }
         }
       }
@@ -2174,6 +3260,12 @@
             "state" : "translated",
             "value" : "Нажмите чтобы добавить обложку (опционально)"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca para añadir portada (opcional)"
+          }
         }
       }
     },
@@ -2185,6 +3277,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Тема"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tema"
           }
         }
       }
@@ -2198,6 +3296,12 @@
             "state" : "translated",
             "value" : "Мыслите визуально"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piensa visualmente"
+          }
         }
       }
     },
@@ -2209,6 +3313,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Действие нельзя отменить."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta acción no se puede deshacer."
           }
         }
       }
@@ -2222,6 +3332,12 @@
             "state" : "translated",
             "value" : "Сегодня, "
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoy, "
+          }
         }
       }
     },
@@ -2233,6 +3349,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Собирайте разрозненную информацию в понятную структуру"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transformar información dispersa en una estructura clara"
           }
         }
       }
@@ -2246,6 +3368,12 @@
             "state" : "translated",
             "value" : "Дерево"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Árbol"
+          }
         }
       }
     },
@@ -2257,6 +3385,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Попробуйте уточнить запрос"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intenta ajustar tu búsqueda"
           }
         }
       }
@@ -2270,6 +3404,12 @@
             "state" : "translated",
             "value" : "Отменить"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deshacer"
+          }
         }
       }
     },
@@ -2282,6 +3422,12 @@
             "state" : "translated",
             "value" : "Без названия"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nodo sin título"
+          }
         }
       }
     },
@@ -2293,6 +3439,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Используйте ИИ с учетом контекста."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa IA con contexto."
           }
         }
       }
@@ -2312,6 +3464,12 @@
             "state" : "translated",
             "value" : "Версия %1$@ (%2$@)"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versión %1$@ (%2$@)"
+          }
         }
       }
     },
@@ -2323,6 +3481,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Режим отображения"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estilo de vista"
           }
         }
       }
@@ -2336,6 +3500,12 @@
             "state" : "translated",
             "value" : "Добро пожаловать в Canvo"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenido a Canvo"
+          }
         }
       }
     },
@@ -2347,6 +3517,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Что должно быть проанализировано?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Qué debe analizarse?"
           }
         }
       }
@@ -2360,6 +3536,12 @@
             "state" : "translated",
             "value" : "Что должно быть сгенерировано?"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Qué debe generarse?"
+          }
         }
       }
     },
@@ -2371,6 +3553,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Что должно быть объединено?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Qué debe fusionarse?"
           }
         }
       }
@@ -2384,6 +3572,12 @@
             "state" : "translated",
             "value" : "Вчера, "
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayer, "
+          }
         }
       }
     },
@@ -2395,6 +3589,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Здесь автоматически отобразятся ваши недавно отредактированные канвасы."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aquí aparecerán automáticamente tus lienzos editados recientemente."
           }
         }
       }
@@ -2408,6 +3608,12 @@
             "state" : "translated",
             "value" : "Увеличить"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acercar"
+          }
         }
       }
     },
@@ -2419,6 +3625,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Уменьшить"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alejar"
           }
         }
       }
