@@ -52,40 +52,81 @@ struct NodeView: View {
         VStack(spacing: 0) {
             let _ = print("NodeView:", node.id)
             let _ = Self._printChanges()
-            VStack(spacing: 8) {
-
-                if let data = node.coverImageData,
-                   let uiImage = decodeCover(data) {
-
-                    Image(uiImage: uiImage)
-                        .resizable()
-                        .scaledToFill()
-                        .frame(width: 100, height: 100)
-                        .clipShape(RoundedRectangle(cornerRadius: 12))
-                        .clipped()
-                        .padding(.top, 4)
-                }
-
-                Text(node.name)
-                    .font(.system(size: 16, weight: .semibold))
-                    .foregroundColor(titleColor)
-                    .multilineTextAlignment(.center)
-
+            
+            if let data = node.coverImageData,
+               let uiImage = decodeCover(data) {
                 if isExpanded {
-                    if node.richText.characters.isEmpty {
-                        Text("No description")
-                            .font(.system(size: 14))
-                            .foregroundColor(secondaryColor)
-                    } else {
-                        Text(node.richText)
-                            .foregroundStyle(titleColor)
-                            .multilineTextAlignment(.leading)
+                    HStack(alignment: .top, spacing: 12) {
+                        Image(uiImage: uiImage)
+                            .resizable()
+                            .scaledToFill()
+                            .frame(width: 100, height: 100)
+                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                            .clipped()
+                            .padding(.top, 4)
+                        
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text(node.name)
+                                .font(.system(size: 16, weight: .semibold))
+                                .foregroundColor(titleColor)
+                                .multilineTextAlignment(.leading)
+
+                            if node.richText.characters.isEmpty {
+                                Text("No description")
+                                    .font(.system(size: 14))
+                                    .foregroundColor(secondaryColor)
+                            } else {
+                                Text(node.richText)
+                                    .foregroundStyle(titleColor)
+                                    .multilineTextAlignment(.leading)
+                            }
+                        }
+                        .padding(.top, 12)
+                    }
+                    .padding(.vertical, 12)
+                    .padding(.horizontal, 16)
+                    .padding(.bottom, 32)
+                } else {
+                    VStack(spacing: 8) {
+                        Image(uiImage: uiImage)
+                            .resizable()
+                            .scaledToFill()
+                            .frame(width: 100, height: 100)
+                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                            .clipped()
+
+                        Text(node.name)
+                            .font(.system(size: 16, weight: .semibold))
+                            .foregroundColor(titleColor)
+                            .multilineTextAlignment(.center)
+                    }
+                    .padding(.horizontal, 16)
+                    .padding(.top, 12)
+                    .padding(.bottom, 12)
+                }
+            } else {
+                VStack(spacing: 8) {
+                    Text(node.name)
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundColor(titleColor)
+                        .multilineTextAlignment(.center)
+
+                    if isExpanded {
+                        if node.richText.characters.isEmpty {
+                            Text("No description")
+                                .font(.system(size: 14))
+                                .foregroundColor(secondaryColor)
+                        } else {
+                            Text(node.richText)
+                                .foregroundStyle(titleColor)
+                                .multilineTextAlignment(.leading)
+                        }
                     }
                 }
+                .padding(.horizontal, 16)
+                .padding(.top, 12)
+                .padding(.bottom, isExpanded ? 32 : 12)
             }
-            .padding(.horizontal, 16)
-            .padding(.top, 12)
-            .padding(.bottom, isExpanded ? 64 : 12)
         }
         .background(
             RoundedRectangle(cornerRadius: 25)
@@ -227,3 +268,4 @@ extension NodeView: Equatable {
         lhs.isMatchingSearch == rhs.isMatchingSearch
     }
 }
+

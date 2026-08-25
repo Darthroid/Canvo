@@ -10,8 +10,10 @@ import SwiftUI
 struct NodeTreeView: View {
     let tree: NodeTree
     var level: Int = 0
+    var onJumpToNode: (() -> Void)? = nil
 
     @State private var isExpanded = true
+    @State private var editingNode: Node?
     @Environment(AppModel.self) private var appModel
 
     var isSelected: Bool {
@@ -41,9 +43,30 @@ struct NodeTreeView: View {
 
                 VStack(alignment: .leading, spacing: 6) {
 
-                    Text(tree.node.name)
-                        .fontWeight(.medium)
-                        .foregroundStyle(Color(isSelected ? .accent : .label))
+                    HStack(alignment: .top, spacing: 4) {
+                        Text(tree.node.name)
+                            .fontWeight(.medium)
+                            .foregroundStyle(Color(isSelected ? .accent : .label))
+                            .textSelection(.enabled)
+                        
+                        Spacer()
+
+                        Menu {
+                            Button("Jump to Node") {
+                                appModel.session.selectedNodeIds = [tree.node.id]
+                                appModel.session.centerOnNodeId = tree.node.id
+                                onJumpToNode?()
+                            }
+                            Button("Open in Editor") {
+                                editingNode = tree.node
+                            }
+                        } label: {
+                            Image(systemName: "ellipsis")
+                                .rotationEffect(.degrees(90))
+                                .foregroundStyle(Color(isSelected ? .accent : .label))
+                                .frame(width: 24, height: 24)
+                        }
+                    }
 
                     if let imageData = tree.node.coverImageData,
                        let uiImage = UIImage(data: imageData) {
@@ -58,14 +81,12 @@ struct NodeTreeView: View {
                         Text(tree.node.richText)
                             .foregroundStyle(.secondary)
                             .multilineTextAlignment(.leading)
+                            .textSelection(.enabled)
                     }
+                    Divider()
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .contentShape(Rectangle())
-                .onTapGesture {
-                    appModel.session.selectedNodeIds = [tree.node.id]
-                    appModel.session.centerOnNodeId = tree.node.id
-                }
             }
             .padding(.vertical, 8)
 
@@ -73,7 +94,8 @@ struct NodeTreeView: View {
                 ForEach(tree.children) { child in
                     NodeTreeView(
                         tree: child,
-                        level: level + 1
+                        level: level + 1,
+                        onJumpToNode: onJumpToNode
                     )
                     .padding(.leading, 12)
                     .environment(appModel)
@@ -91,5 +113,10 @@ struct NodeTreeView: View {
             }
             .padding(.leading, 6)
         }
+        .sheet(item: $editingNode) { node in
+            NodeEditorView(node: node)
+                .environment(appModel)
+        }
     }
 }
+

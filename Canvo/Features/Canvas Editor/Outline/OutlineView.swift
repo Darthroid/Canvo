@@ -39,7 +39,8 @@ struct OutlineView: View {
                 ForEach(outline) { tree in
                     NodeTreeView(
                         tree: tree,
-                        level: 0
+                        level: 0,
+                        onJumpToNode: { appModel.outlineOpen = false }
                     )
                     .listRowBackground(Color.clear)
                     .environment(appModel)
@@ -88,3 +89,4 @@ struct OutlineView: View {
         #endif
     }
 }
+
