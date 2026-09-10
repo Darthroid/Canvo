@@ -10,6 +10,9 @@ import SwiftUI
 struct CanvasOnboardingView: View {
     @Environment(\.dismiss) private var dismiss
     @EnvironmentObject private var themeStore: ThemeStore
+    
+    @AppStorage("hasSeenCanvasOnboarding")
+    private var hasSeenCanvasOnboarding: Bool = false
 
     @State private var currentPage = 0
 
@@ -19,6 +22,7 @@ struct CanvasOnboardingView: View {
             HStack {
                 Spacer()
                 Button("Skip") {
+                    hasSeenCanvasOnboarding = true
                     dismiss()
                 }
                 .padding()
@@ -45,6 +49,7 @@ struct CanvasOnboardingView: View {
                         currentPage += 1
                     }
                 } else {
+                    hasSeenCanvasOnboarding = true
                     dismiss()
                 }
             } label: {

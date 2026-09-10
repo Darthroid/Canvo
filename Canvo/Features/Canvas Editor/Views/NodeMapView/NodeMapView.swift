@@ -525,9 +525,6 @@ struct NodeMapView: View {
             })) {
                 CanvasOnboardingView()
                     .environmentObject(themeStore)
-                    .onDisappear {
-                        hasSeenCanvasOnboarding = true
-                    }
             }
             .alert(
                 "Delete Node",
